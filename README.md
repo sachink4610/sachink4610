@@ -6,7 +6,7 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=28&duration=3000&pause=1000&color=70A5FD&center=true&vCenter=true&width=750&lines=Hey+there%2C+I'm+Sachin+K+%F0%9F%91%8B;CS+Student+%40+Presidency+University;Hardware+%2B+Web+%2B+AI+Builder;Always+Learning%2C+Always+Building)](https://github.com/sachink4610)
 
-<img src=["https://komarev.com/ghpvc/?username=sachink4610&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile Views"](https://miro.medium.com/1*ej3iSp95_UJSi82U4bm7vA.jpeg)/>
+<img src="https://komarev.com/ghpvc/?username=sachink4610&label=Profile+Views&color=70a5fd&style=flat-square" alt="Profile Views" />
 
 </div>
 
